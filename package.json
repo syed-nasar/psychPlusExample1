@@ -1,0 +1,25 @@
+{
+  "name": "wikipedia-playwright-automation",
+  "version": "1.0.0",
+  "description": "Take-home assignment: Web UI automation for Wikipedia using Playwright.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "wikipedia",
+    "ui-testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "@playwright/test": "^1.49.0"
+  }
+}
